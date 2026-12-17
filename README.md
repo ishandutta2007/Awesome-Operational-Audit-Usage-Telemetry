@@ -156,6 +156,22 @@ Star the repo if you find it useful!
 
 
 
+## Support
+
+
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing improvements
+- 📢 **Sharing** with your team and network
+- ☕ **Sponsoring** the maintainer
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-pink?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ishandutta2007)
+
+---
+
+
 ## Disclaimer
 
 
