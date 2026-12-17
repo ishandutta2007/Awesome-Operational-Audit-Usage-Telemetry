@@ -154,7 +154,7 @@
         fill="url(#titleGradient)"
         filter="url(#glow)"
         dominant-baseline="middle">
-    Awesome Operational Audit & Usage Telemetry
+    Awesome Operational Audit &amp; Usage Telemetry
   </text>
   
   <!-- Subtitle -->
